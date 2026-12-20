@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All rights reserved"
+
+[[mods]]
+modId="thatwaseasy"
+version="1.0.0"
+displayName="That Was Easy"
+description="Server-only: says \"that was easy!\" in chat to everyone when a player joins."
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.thatwaseasy]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="SERVER"
